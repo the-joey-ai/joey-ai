@@ -22,7 +22,7 @@ No ARCHITECTURE, DESIGN, SPEC, or ENHANCEMENTS. This is a showroom, not a build.
 ## Sessions
 **Open.** Read `SECURITY.md`. If the session is about changing the method itself, stop; that work happens in private and arrives here as a cleaned copy.
 **During.** Sweep for anything that names the owner's other work, machines, paths, or services before anything ships; record what was stripped in the commit message.
-**Close.** Commit. Push. Never force-push.
+**Close.** Commit. Push to `main`, with no pull request: only the owner's agents write here and nothing ships from `main` by itself, since a release is cut by hand. Anyone else writing here, or anything that ships on a push, moves it to pull requests. Never force-push.
 
 ## House Rules
 - **Open to publish, not to live.** This folder receives a cleaned copy, which is a new artefact, not a private folder with a different remote.
