@@ -1,7 +1,7 @@
 # Joey-ai
 The public home of taught skills and plugins from [joey.ai](https://joeyai.substack.com). Not a workplace: nothing here is a source of anything except what it ships.
 
-This repo is **public** and standalone. Its project record lives in the owner's private notes, found by this repo's URL; nothing in this tree points back there. Runtime is none.
+This repo is **public** and standalone. It has no companion notes: its record is its commit history, and nothing in this tree points to the owner's private work. Runtime is none.
 
 ## Purpose
 Ship cleaned artefacts so a post can point at something that works. A good session publishes a copy, or decides not to. It does not derive the practice; that happens elsewhere, in private.
