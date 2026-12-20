@@ -1,5 +1,5 @@
 # Joey-ai
-The public home of taught skills and plugins from [joey.ai](https://joeyai.substack.com). Not a workplace: nothing here is a source of anything except what it ships.
+The public home of taught skills and plugins from [joey.ai](https://joeyai.substack.com). Not a workplace: nothing here is a source of anything except what it ships. Active.
 
 This repo is **public** and standalone. It has no companion notes: its record is its commit history, and nothing in this tree points to the owner's private work. Runtime is none.
 
